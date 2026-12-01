@@ -1,4 +1,4 @@
-import e from"cos1:435a4ad43c0fec7751150583b42bb0174bed98ea2931c27026bece2266a0f82e";function t(e,t){t===void 0&&(t={});var n=t.insertAt;if(!(!e||typeof document>`u`)){var r=document.head||document.getElementsByTagName(`head`)[0],i=document.createElement(`style`);i.type=`text/css`,n===`top`&&r.firstChild?r.insertBefore(i,r.firstChild):r.appendChild(i),i.styleSheet?i.styleSheet.cssText=e:i.appendChild(document.createTextNode(e))}}t(`pinch-zoom {
+import e from"cos1:924639faec801f8c96acf097300d20eeb7ed9f27aa3b5eaadad842f22832f541";function t(e,t){t===void 0&&(t={});var n=t.insertAt;if(e&&typeof document<`u`){var r=document.head||document.getElementsByTagName(`head`)[0],i=document.createElement(`style`);i.type=`text/css`,n===`top`&&r.firstChild?r.insertBefore(i,r.firstChild):r.appendChild(i),i.styleSheet?i.styleSheet.cssText=e:i.appendChild(document.createTextNode(e))}}t(`pinch-zoom {
   display: block;
   overflow: hidden;
   touch-action: none;
